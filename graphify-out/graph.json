@@ -9,7 +9,7 @@
       "source_file": "apps/api/app/main.py",
       "source_location": "L1",
       "id": "api_app_main_py",
-      "community": 0,
+      "community": 1,
       "norm_label": "main.py"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "apps/api/app/main.py",
       "source_location": "L8",
       "id": "main_create_app",
-      "community": 0,
+      "community": 1,
       "norm_label": "create_app()"
     },
     {
@@ -29,6 +29,69 @@
       "id": "api_app_init_py",
       "community": 6,
       "norm_label": "__init__.py"
+    },
+    {
+      "label": "db_models.py",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L1",
+      "id": "api_app_db_models_py",
+      "community": 0,
+      "norm_label": "db_models.py"
+    },
+    {
+      "label": "AudioClip",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L15",
+      "id": "db_models_audioclip",
+      "community": 0,
+      "norm_label": "audioclip"
+    },
+    {
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "base",
+      "community": 0,
+      "norm_label": "base"
+    },
+    {
+      "label": "TasteSession",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L51",
+      "id": "db_models_tastesession",
+      "community": 0,
+      "norm_label": "tastesession"
+    },
+    {
+      "label": "ClipRating",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L72",
+      "id": "db_models_cliprating",
+      "community": 0,
+      "norm_label": "cliprating"
+    },
+    {
+      "label": "TasteProfile",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L90",
+      "id": "db_models_tasteprofile",
+      "community": 0,
+      "norm_label": "tasteprofile"
+    },
+    {
+      "label": "SessionFeedback",
+      "file_type": "code",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L107",
+      "id": "db_models_sessionfeedback",
+      "community": 0,
+      "norm_label": "sessionfeedback"
     },
     {
       "label": "__init__.py",
@@ -45,7 +108,7 @@
       "source_file": "apps/api/app/core/config.py",
       "source_location": "L1",
       "id": "api_app_core_config_py",
-      "community": 2,
+      "community": 1,
       "norm_label": "config.py"
     },
     {
@@ -72,7 +135,7 @@
       "source_file": "apps/api/app/core/config.py",
       "source_location": "L24",
       "id": "config_cors_origin_list",
-      "community": 2,
+      "community": 1,
       "norm_label": "cors_origin_list()"
     },
     {
@@ -81,7 +144,7 @@
       "source_file": "apps/api/app/core/config.py",
       "source_location": "L29",
       "id": "config_get_settings",
-      "community": 0,
+      "community": 1,
       "norm_label": "get_settings()"
     },
     {
@@ -89,9 +152,45 @@
       "file_type": "rationale",
       "source_file": "apps/api/app/core/config.py",
       "source_location": "L8",
-      "id": "config_rationale_8",
       "community": 1,
-      "norm_label": "application settings loaded from environment variables."
+      "norm_label": "application settings loaded from environment variables.",
+      "id": "config_rationale_8"
+    },
+    {
+      "label": "db.py",
+      "file_type": "code",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L1",
+      "id": "api_app_core_db_py",
+      "community": 2,
+      "norm_label": "db.py"
+    },
+    {
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L9",
+      "id": "db_base",
+      "community": 0,
+      "norm_label": "base"
+    },
+    {
+      "label": "DeclarativeBase",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "declarativebase",
+      "community": 0,
+      "norm_label": "declarativebase"
+    },
+    {
+      "label": "get_session()",
+      "file_type": "code",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L18",
+      "id": "db_get_session",
+      "community": 2,
+      "norm_label": "get_session()"
     },
     {
       "label": "__init__.py",
@@ -239,6 +338,186 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "api_app_db_models_py",
+      "_tgt": "db_models_audioclip",
+      "source": "api_app_db_models_py",
+      "target": "db_models_audioclip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_src": "api_app_db_models_py",
+      "_tgt": "db_models_tastesession",
+      "source": "api_app_db_models_py",
+      "target": "db_models_tastesession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "api_app_db_models_py",
+      "_tgt": "db_models_cliprating",
+      "source": "api_app_db_models_py",
+      "target": "db_models_cliprating",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "_src": "api_app_db_models_py",
+      "_tgt": "db_models_tasteprofile",
+      "source": "api_app_db_models_py",
+      "target": "db_models_tasteprofile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_src": "api_app_db_models_py",
+      "_tgt": "db_models_sessionfeedback",
+      "source": "api_app_db_models_py",
+      "target": "db_models_sessionfeedback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "db_models_audioclip",
+      "_tgt": "base",
+      "source": "db_models_audioclip",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "db_models_audioclip",
+      "_tgt": "db_base",
+      "source": "db_models_audioclip",
+      "target": "db_base",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_src": "db_models_tastesession",
+      "_tgt": "base",
+      "source": "base",
+      "target": "db_models_tastesession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "db_models_cliprating",
+      "_tgt": "base",
+      "source": "base",
+      "target": "db_models_cliprating",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "_src": "db_models_tasteprofile",
+      "_tgt": "base",
+      "source": "base",
+      "target": "db_models_tasteprofile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_src": "db_models_sessionfeedback",
+      "_tgt": "base",
+      "source": "base",
+      "target": "db_models_sessionfeedback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "db_models_tastesession",
+      "_tgt": "db_base",
+      "source": "db_models_tastesession",
+      "target": "db_base",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "db_models_cliprating",
+      "_tgt": "db_base",
+      "source": "db_models_cliprating",
+      "target": "db_base",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "db_models_tasteprofile",
+      "_tgt": "db_base",
+      "source": "db_models_tasteprofile",
+      "target": "db_base",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "apps/api/app/db_models.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "db_models_sessionfeedback",
+      "_tgt": "db_base",
+      "source": "db_models_sessionfeedback",
+      "target": "db_base",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/api/app/core/config.py",
       "source_location": "L7",
       "weight": 1.0,
@@ -306,6 +585,42 @@
       "_tgt": "config_settings",
       "source": "config_settings",
       "target": "config_rationale_8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "api_app_core_db_py",
+      "_tgt": "db_base",
+      "source": "api_app_core_db_py",
+      "target": "db_base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "api_app_core_db_py",
+      "_tgt": "db_get_session",
+      "source": "api_app_core_db_py",
+      "target": "db_get_session",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/api/app/core/db.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "db_base",
+      "_tgt": "declarativebase",
+      "source": "db_base",
+      "target": "declarativebase",
       "confidence_score": 1.0
     },
     {
