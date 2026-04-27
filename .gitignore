@@ -31,3 +31,8 @@ pnpm-debug.log*
 
 # Supabase local
 .supabase/
+
+# Graphify cache (keep graph.json, graph.html, GRAPH_REPORT.md)
+graphify-out/cache/
+graphify-out/manifest.json
+graphify-out/cost.json
