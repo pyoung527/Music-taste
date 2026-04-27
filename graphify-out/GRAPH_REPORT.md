@@ -1,7 +1,7 @@
 # Graph Report - music-taste-mvp  (2026-04-27)
 
 ## Corpus Check
-- 16 files · ~10,731 words
+- 16 files · ~12,058 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

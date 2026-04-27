@@ -295,7 +295,7 @@
       "label": "RootLayout()",
       "file_type": "code",
       "source_file": "apps/web/app/layout.tsx",
-      "source_location": "L20",
+      "source_location": "L22",
       "id": "layout_rootlayout",
       "community": 5,
       "norm_label": "rootlayout()"
@@ -415,9 +415,9 @@
       "weight": 0.8,
       "_src": "db_models_audioclip",
       "_tgt": "db_base",
+      "confidence_score": 0.5,
       "source": "db_models_audioclip",
-      "target": "db_base",
-      "confidence_score": 0.5
+      "target": "db_base"
     },
     {
       "relation": "inherits",
@@ -475,9 +475,9 @@
       "weight": 0.8,
       "_src": "db_models_tastesession",
       "_tgt": "db_base",
+      "confidence_score": 0.5,
       "source": "db_models_tastesession",
-      "target": "db_base",
-      "confidence_score": 0.5
+      "target": "db_base"
     },
     {
       "relation": "uses",
@@ -487,9 +487,9 @@
       "weight": 0.8,
       "_src": "db_models_cliprating",
       "_tgt": "db_base",
+      "confidence_score": 0.5,
       "source": "db_models_cliprating",
-      "target": "db_base",
-      "confidence_score": 0.5
+      "target": "db_base"
     },
     {
       "relation": "uses",
@@ -499,9 +499,9 @@
       "weight": 0.8,
       "_src": "db_models_tasteprofile",
       "_tgt": "db_base",
+      "confidence_score": 0.5,
       "source": "db_models_tasteprofile",
-      "target": "db_base",
-      "confidence_score": 0.5
+      "target": "db_base"
     },
     {
       "relation": "uses",
@@ -511,9 +511,9 @@
       "weight": 0.8,
       "_src": "db_models_sessionfeedback",
       "_tgt": "db_base",
+      "confidence_score": 0.5,
       "source": "db_models_sessionfeedback",
-      "target": "db_base",
-      "confidence_score": 0.5
+      "target": "db_base"
     },
     {
       "relation": "contains",
@@ -651,7 +651,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/app/layout.tsx",
-      "source_location": "L20",
+      "source_location": "L22",
       "weight": 1.0,
       "_src": "web_app_layout_tsx",
       "_tgt": "layout_rootlayout",

@@ -20,6 +20,7 @@
 - Prefer small commits after each task group.
 - Backend logic should be tested first where practical.
 - If a real Supabase project is not yet configured, use local PostgreSQL-compatible development and keep migrations ready for Supabase.
+- Before implementing user-facing frontend screens, follow `DESIGN.md` as the source of truth for visual identity, tokens, components, accessibility contrast, and UX tone.
 
 ---
 
@@ -28,12 +29,12 @@
 1. Project scaffold
 2. Database migrations and seed schema
 3. FastAPI foundation
-4. Taste analysis service with tests
-5. Clip selection and session API
-6. Result and feedback API
-7. Next.js frontend scaffold
-8. Landing/test/result/feedback UX
-9. Seed clip tooling and sample dataset
+4. Clip selection and repositories
+5. Backend API routes
+6. Seed data and metadata tools
+7. Design system and frontend token integration
+8. Next.js frontend API client and types
+9. Landing/test/result/feedback UX
 10. Local end-to-end verification
 11. Deployment preparation
 
@@ -843,9 +844,80 @@ git commit -m "feat: add audio clip seed script"
 
 ---
 
-# Milestone 7: Frontend API Client and Types
+# Milestone 7: Design System and Frontend Token Integration
 
-## Task 7.1: Add frontend API types
+## Task 7.1: Define product design system
+
+**Objective:** Establish the visual identity, UI principles, and machine-readable design tokens before user-facing frontend implementation.
+
+**Files:**
+- Create: `DESIGN.md`
+- Create: `apps/web/design.theme.json`
+- Create: `apps/web/tokens.dtcg.json`
+
+**Design direction:**
+
+- Warm, nocturnal, tactile listening-room feel.
+- Light landing/result pages with focused dark test cards.
+- Violet primary action, orange warmth/accent, green/red rating feedback.
+- Korean-first, ordinary-listener-friendly copy.
+- Mobile-first test flow with large touch targets.
+
+**Verification:**
+
+```bash
+npx -y @google/design.md lint DESIGN.md
+npx -y @google/design.md export --format tailwind DESIGN.md > apps/web/design.theme.json
+npx -y @google/design.md export --format dtcg DESIGN.md > apps/web/tokens.dtcg.json
+```
+
+Expected: no lint errors. WCAG contrast warnings must be fixed before UI implementation; unused-token warnings are acceptable for MVP if tokens are documented and expected to be used in later components.
+
+**Commit:**
+
+```bash
+git add DESIGN.md apps/web/design.theme.json apps/web/tokens.dtcg.json docs/implementation-plan-v0.1.md
+git commit -m "docs: define design system"
+```
+
+---
+
+## Task 7.2: Wire design tokens into Tailwind v4 globals
+
+**Objective:** Make frontend styling use the design system as CSS variables and Tailwind theme tokens.
+
+**Files:**
+- Modify: `apps/web/app/globals.css`
+
+**Implementation notes:**
+
+- Keep Tailwind v4 CSS-first configuration.
+- Replace default `--background` / `--foreground` tokens with DESIGN.md-aligned variables.
+- Add reusable variables for surfaces, borders, rating colors, shadows, and radii.
+- Respect `prefers-color-scheme` but do not let it override the explicit test-card dark surface decisions.
+
+**Verification:**
+
+```bash
+cd apps/web
+npm run lint
+npm run build
+```
+
+Expected: pass.
+
+**Commit:**
+
+```bash
+git add apps/web/app/globals.css
+git commit -m "style: add design tokens to frontend globals"
+```
+
+---
+
+# Milestone 8: Frontend API Client and Types
+
+## Task 8.1: Add frontend API types
 
 **Objective:** Mirror backend response types in TypeScript.
 
@@ -880,7 +952,7 @@ git commit -m "feat: add frontend api types"
 
 ---
 
-## Task 7.2: Add frontend API client
+## Task 8.2: Add frontend API client
 
 **Objective:** Centralize REST calls from frontend.
 
@@ -914,9 +986,9 @@ git commit -m "feat: add frontend api client"
 
 ---
 
-# Milestone 8: Frontend UX
+# Milestone 9: Frontend UX
 
-## Task 8.1: Implement landing page
+## Task 9.1: Implement landing page
 
 **Objective:** Let users understand product and start a session.
 
@@ -949,7 +1021,7 @@ git commit -m "feat: add landing page and start flow"
 
 ---
 
-## Task 8.2: Implement audio player component
+## Task 9.2: Implement audio player component
 
 **Objective:** Provide reliable 10-second clip playback controls.
 
@@ -977,7 +1049,7 @@ git commit -m "feat: add audio player component"
 
 ---
 
-## Task 8.3: Implement test page shell
+## Task 9.3: Implement test page shell
 
 **Objective:** Fetch and display current test session.
 
@@ -1006,7 +1078,7 @@ git commit -m "feat: add taste test page shell"
 
 ---
 
-## Task 8.4: Implement rating controls and swipe animation
+## Task 9.4: Implement rating controls and swipe animation
 
 **Objective:** Let users rate clips with buttons and swipe-like interaction.
 
@@ -1036,7 +1108,7 @@ git commit -m "feat: add rating controls and swipe flow"
 
 ---
 
-## Task 8.5: Implement result page
+## Task 9.5: Implement result page
 
 **Objective:** Render taste summary, traits, keywords, and recommendation groups.
 
@@ -1068,7 +1140,7 @@ git commit -m "feat: add result page"
 
 ---
 
-## Task 8.6: Implement taste map component
+## Task 9.6: Implement taste map component
 
 **Objective:** Visualize liked/disliked clips and taste center.
 
@@ -1097,7 +1169,7 @@ git commit -m "feat: add taste map visualization"
 
 ---
 
-## Task 8.7: Implement feedback form
+## Task 9.7: Implement feedback form
 
 **Objective:** Collect beta feedback from result page.
 
@@ -1127,9 +1199,9 @@ git commit -m "feat: add beta feedback form"
 
 ---
 
-# Milestone 9: Local E2E and QA
+# Milestone 10: Local E2E and QA
 
-## Task 9.1: Add developer run instructions
+## Task 10.1: Add developer run instructions
 
 **Objective:** Make local development reproducible.
 
@@ -1158,7 +1230,7 @@ git commit -m "docs: add local development instructions"
 
 ---
 
-## Task 9.2: Run backend test suite
+## Task 10.2: Run backend test suite
 
 **Objective:** Verify backend correctness.
 
@@ -1184,7 +1256,7 @@ Only commit if changes were needed.
 
 ---
 
-## Task 9.3: Run frontend lint/build
+## Task 10.3: Run frontend lint/build
 
 **Objective:** Verify frontend compiles.
 
@@ -1211,7 +1283,7 @@ Only commit if changes were needed.
 
 ---
 
-## Task 9.4: Manual full-flow QA
+## Task 10.4: Manual full-flow QA
 
 **Objective:** Verify MVP beta journey end to end.
 
@@ -1245,9 +1317,9 @@ git commit -m "test: add manual qa results for mvp flow"
 
 ---
 
-# Milestone 10: Deployment Preparation
+# Milestone 11: Deployment Preparation
 
-## Task 10.1: Add deployment docs
+## Task 11.1: Add deployment docs
 
 **Objective:** Prepare Vercel + Render/Fly.io + Supabase deployment.
 
@@ -1273,7 +1345,7 @@ git commit -m "docs: add deployment guide"
 
 ---
 
-## Task 10.2: Add production smoke checklist
+## Task 11.2: Add production smoke checklist
 
 **Objective:** Define minimal checks after deployment.
 

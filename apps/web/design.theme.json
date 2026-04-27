@@ -1,0 +1,126 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#17131f",
+        "secondary": "#625b71",
+        "tertiary": "#7c3aed",
+        "accent": "#f97316",
+        "success": "#15803d",
+        "warning": "#d97706",
+        "danger": "#dc2626",
+        "background": "#fffbf7",
+        "surface": "#ffffff",
+        "surfaceMuted": "#f4efe7",
+        "border": "#e4d8c8",
+        "text": "#17131f",
+        "textMuted": "#625b71",
+        "inverseText": "#ffffff",
+        "darkBackground": "#100d16",
+        "darkSurface": "#1a1623",
+        "darkSurfaceMuted": "#261f33",
+        "darkBorder": "#3a3148",
+        "darkText": "#f9f4ef",
+        "darkTextMuted": "#c9bed6"
+      },
+      "fontFamily": {
+        "display": [
+          "Inter"
+        ],
+        "h1": [
+          "Inter"
+        ],
+        "h2": [
+          "Inter"
+        ],
+        "h3": [
+          "Inter"
+        ],
+        "body-lg": [
+          "Inter"
+        ],
+        "body-md": [
+          "Inter"
+        ],
+        "body-sm": [
+          "Inter"
+        ],
+        "label": [
+          "Inter"
+        ]
+      },
+      "fontSize": {
+        "display": [
+          "3.5rem",
+          {
+            "letterSpacing": "-0.045em",
+            "fontWeight": "760"
+          }
+        ],
+        "h1": [
+          "2.5rem",
+          {
+            "letterSpacing": "-0.035em",
+            "fontWeight": "740"
+          }
+        ],
+        "h2": [
+          "1.75rem",
+          {
+            "letterSpacing": "-0.025em",
+            "fontWeight": "700"
+          }
+        ],
+        "h3": [
+          "1.25rem",
+          {
+            "letterSpacing": "-0.015em",
+            "fontWeight": "680"
+          }
+        ],
+        "body-lg": [
+          "1.125rem",
+          {
+            "fontWeight": "450"
+          }
+        ],
+        "body-md": [
+          "1rem",
+          {
+            "fontWeight": "450"
+          }
+        ],
+        "body-sm": [
+          "0.875rem",
+          {
+            "fontWeight": "450"
+          }
+        ],
+        "label": [
+          "0.75rem",
+          {
+            "letterSpacing": "0.08em",
+            "fontWeight": "700"
+          }
+        ]
+      },
+      "borderRadius": {
+        "xs": "6px",
+        "sm": "10px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "32px",
+        "pill": "999px"
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "32px",
+        "2xl": "48px",
+        "3xl": "72px"
+      }
+    }
+  }
+}
