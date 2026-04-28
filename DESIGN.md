@@ -1,12 +1,18 @@
 ---
 version: alpha
 name: Music Taste Map
-description: A warm, nocturnal, tactile design system for a swipe-based music taste discovery MVP.
+description: A Leonardo.ai-inspired, nocturnal, cinematic design system for a swipe-based music taste discovery MVP.
+designReferences:
+  primary: "https://leonardo.ai/"
+  notes: "Reference the cinematic dark canvas, luminous gradients, glassy creator-tool cards, and visual-gallery energy without copying brand assets or proprietary UI exactly."
 colors:
   primary: "#17131F"
   secondary: "#625B71"
   tertiary: "#7C3AED"
   accent: "#F97316"
+  electricCyan: "#22D3EE"
+  neonViolet: "#A855F7"
+  deepIndigo: "#0B0814"
   success: "#15803D"
   warning: "#D97706"
   danger: "#DC2626"
@@ -138,7 +144,32 @@ The design system prioritizes:
 - **Explainability:** Result screens must present traits, keywords, and map axes with calm hierarchy.
 - **Mobile-first comfort:** The core test is one-handed and should avoid dense layouts.
 
-Tone keywords: warm, nocturnal, curious, expressive, grounded, beta-friendly.
+Tone keywords: nocturnal, cinematic, premium, curious, expressive, grounded, beta-friendly.
+
+## Primary Design Reference: Leonardo.ai
+
+Use `https://leonardo.ai/` as the main visual reference for the web MVP, especially the landing page and result-sharing surfaces. The goal is **inspired by**, not a direct clone.
+
+Adopt:
+
+- **Cinematic dark-first hero:** deep near-black/indigo background, large confident headline, minimal chrome, and strong focal CTA.
+- **Luminous gradients:** violet, cyan, and warm orange light blooms used behind cards or hero artwork, not as noisy full-page decoration.
+- **Glassy creator-tool surfaces:** translucent cards, subtle borders, and soft blur for sample/result panels.
+- **Gallery energy:** use album-art-like tiles, waveform panels, or abstract sound-texture thumbnails to make the music taste product feel visual and shareable.
+- **Premium AI-product pacing:** short sections, bold visual modules, strong before/after/result moments.
+
+Avoid:
+
+- Copying Leonardo.ai branding, exact layouts, screenshots, icons, or proprietary assets.
+- Generic “AI purple gradient” sameness; keep the music identity through waveform, listening-room, and taste-map metaphors.
+- Over-decorating the test flow; the rating screen should remain focused and fast.
+
+Practical translation for Music Taste Map:
+
+- Landing page: Leonardo-like cinematic hero + animated/abstract music collage.
+- Test page: dark glass music card with waveform/progress and clear rating actions.
+- Results page: premium share card with gradient aura, taste-map visualization, and keyword chips.
+- Feedback page/modal: simple glass panel, low friction, no dashboard density.
 
 ## Colors
 
@@ -147,13 +178,16 @@ The palette combines an ink-like aubergine base with a violet primary action and
 - **Primary `#17131F`:** main text and high-contrast structural color.
 - **Tertiary `#7C3AED`:** primary CTA, selected states, active progress, and taste-map emphasis.
 - **Accent `#F97316`:** warmth, highlights, “love” accents, and moments of delight. Use sparingly.
-- **Background `#FFFBF7`:** warm off-white for approachable landing and result pages.
+- **Electric Cyan `#22D3EE`:** Leonardo-inspired luminous edge light, waveform glow, and secondary gradient stop.
+- **Neon Violet `#A855F7`:** luminous violet glow for hero/result aura; keep `#7C3AED` as the stable CTA color.
+- **Deep Indigo `#0B0814`:** darkest cinematic canvas for Leonardo-inspired landing/test sections.
+- **Background `#FFFBF7`:** warm off-white for approachable supporting sections when needed.
 - **Surface `#FFFFFF`:** cards and panels.
 - **Surface Muted `#F4EFE7`:** secondary panels, section bands, and neutral buttons.
 - **Dark Background `#100D16`:** immersive listening/test surfaces.
 - **Dark Surface `#1A1623`:** audio card surface in the taste test.
 
-Use light mode by default for landing/results. Use dark immersive surfaces for the active listening card or test route where audio focus matters.
+Use dark mode by default for landing hero, active test, and shareable result hero. Use light/off-white sections only for longer explanatory content where readability matters.
 
 ## Typography
 
